@@ -1,0 +1,25 @@
+Schema tabella per app di gestione di auto usate messe in vendita da un concessionario
+
+nome tabella: USED_CARS [auto usata messa in vendita dal concessionario]
+
+ID               -- BIGINT          -- UNIQUE, AUTOINCREMENT, NOT NULL      - PRIMARY KEY
+MARCA            -- VARCHAR(100)    -- NOT NULL
+MODELLO          -- VARCHAR(100)    -- NOT NULL
+VERSIONE         -- VARCHAR(100)    -- NULL
+ANNO             -- YEAR            -- NOT NULL
+CHILOMETRAGGIO   -- INT             -- NOT NULL
+TIPO_CARBURANTE  -- VARCHAR(50)     -- NOT NULL
+CAMBIO           -- VARCHAR(50)     -- NOT NULL
+POTENZA_CV       -- SMALLINT        -- NULL
+CILINDRATA       -- SMALLINT        -- NULL
+COLORE           -- VARCHAR(50)     -- NULL
+PORTE            -- SMALLINT        -- NOT NULL
+POSTI            -- SMALLINT        -- NOT NULL
+PREZZO           -- DECIMAL(10,2)   -- NOT NULL
+NUMERO_TARGA     -- VARCHAR(10)     -- UNIQUE, NOT NULL
+NUMERO_TELAIO    -- VARCHAR(50)     -- UNIQUE, NOT NULL
+DATA_ARRIVO      -- DATE            -- NULL
+DISPONIBILE      -- BOOLEAN         -- NOT NULL, DEFAULT(TRUE)
+CONDIZIONE       -- TEXT            -- NULL
+NOTE             -- TEXT            -- NULL
+
